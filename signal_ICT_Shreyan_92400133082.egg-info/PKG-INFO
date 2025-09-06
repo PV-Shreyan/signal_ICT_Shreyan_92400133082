@@ -1,0 +1,24 @@
+Metadata-Version: 2.4
+Name: signal_ICT_Shreyan_92400133082
+Version: 0.1.0
+Summary: Signal generation and operations package for ICT assignment
+Author-email: Shreyan <pvenkatashreyan.126972@marwadiuniversity.ac.in>
+Project-URL: Homepage, https://github.com/PV-Shreyan/PWP-Long-Hour.git
+Project-URL: Issues, https://github.com/PV-Shreyan/PWP-Long-Hour.git
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+License-File: LICENSE.txt
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Dynamic: license-file
+
+# -*- coding: utf-8 -*-
+
+This package contains basic signal generation and operations modules for ICT coursework.
+- unitary_signals.py
+- trigonometric_signals.py
+- operations.py
+- main.py
